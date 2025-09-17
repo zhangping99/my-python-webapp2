@@ -1,7 +1,7 @@
 pipeline {
-    agent any  # 使用 Windows 本地 Jenkins 节点
+    agent any  // 使用 Windows 本地 Jenkins 节点
     triggers {
-        pollSCM('H/5 * * * *')  # 每 5 分钟检查 GitHub 代码变更
+        pollSCM('H/5 * * * *')  // 每 5 分钟检查 GitHub 代码变更
     }
     stages {
         // 阶段1：拉取 GitHub 代码
